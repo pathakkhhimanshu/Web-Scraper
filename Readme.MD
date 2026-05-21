@@ -4,13 +4,6 @@ I built this project to demonstrate a clean, modular approach to web scraping, a
 
 Instead of hiding behind heavy frameworks, heavy ORMs, or bloating the HTML with inline styles, I wrote this using raw SQL, vanilla JavaScript, and an organized asset structure to keep the pipeline lightweight and fast.
 
----
-
-## Screenshot
-
-> Add your screenshot here! Run the app locally and visit `http://localhost:5000` to capture it.
-
----
 
 ## Technical Highlights & Decisions
 
